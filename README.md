@@ -1,16 +1,75 @@
-# React + Vite
+# 🌐 Personal Portfolio — Harman
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my **personal portfolio website**, built using **React + Vite** and hosted on **GitHub Pages**.
+As a **frontend developer fresher**, I’ve created this portfolio to showcase my skills, learning journey, and the projects I’ve built while exploring modern web technologies.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 **Portfolio:** [https://harman077.github.io/portfolio](https://harman077.github.io/portfolio)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 About Me
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Hi! I’m **Harman**, a passionate frontend developer who loves turning ideas into interactive and responsive web experiences.
+I enjoy solving real-world problems through clean, simple, and functional UI design.
+
+* 💻 Skilled in **HTML, CSS, JavaScript, React, and Bootstrap**
+* ⚙️ Basic understanding of **APIs, Git, and responsive web design**
+* 🎯 Focused on learning **full-stack development and modern JS frameworks**
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React, HTML5, CSS3, JavaScript (ES6+)
+* **Styling:** Bootstrap, Flexbox, CSS Grid
+* **Tools:** Git, GitHub, Vite, VS Code
+* **Deployment:** GitHub Pages
+
+---
+
+## 📂 Featured Projects
+
+### 📝 Todo App
+
+A simple and responsive task management app that allows users to:
+
+* Add, delete, and mark tasks as completed
+* Store data persistently in the browser (localStorage)
+* Manage daily productivity in a clean interface
+
+🔗 [Live Demo](https://harman077.github.io/todo-app/)
+💻 [Source Code](https://github.com/harman077/todo-app)
+
+---
+
+### 🌦️ Weather App
+
+A modern weather forecast application built with **React** that fetches real-time data using an external **Weather API**.
+
+Features:
+
+* Displays current temperature, humidity, and weather conditions
+* Shows relevant icons and background changes
+* Responsive design for mobile and desktop
+
+🔗 [Live Demo](https://harman077.github.io/weather-app/)
+💻 [Source Code](https://github.com/harman077/weather-app)
+
+---
+
+
+## 📫 Contact Me
+
+I’m always open to new opportunities, collaborations, or discussions about frontend development!
+
+📧 **Email:** [dhaliwalharman397@gmail.com](mailto:dhaliwalharman397@gmail.com)
+💼 **LinkedIn:** [linkedin.com/in/harman-dhaliwal-8a516024a/](https://linkedin.com/in/harman-dhaliwal-8a516024a/)
+🐙 **GitHub:** [github.com/harman077](https://github.com/harman077)
+
+---
+
+⭐ *If you like my projects, please give them a star — it really motivates me to keep building and learning!*
