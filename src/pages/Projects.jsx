@@ -32,7 +32,7 @@ const Projects = () => {
   description:
     "SlipKart is a modern e-commerce web application built with React and Redux Toolkit. It allows users to browse products, add items to the cart, manage quantities, and view the total price in real time. The project focuses on component-based architecture, state management with Redux, and a responsive UI for a smooth shopping experience.",
   github: "https://github.com/harman077/slipkart",
-  live: "https://vercel.com/harman077s-projects/slipkart",
+  live: "https://slipkart-seven.vercel.app/",
 },
   ];
 
